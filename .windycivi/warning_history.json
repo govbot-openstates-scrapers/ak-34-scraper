@@ -10,5 +10,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-12": {
+    "warning_count": 12,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "01:25:57 WARNING openstates: no roll call for (S) PASSED Y19 N1 at https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB14&Page=02901#2901",
+      "01:27:14 WARNING openstates: Falling back to short title on https://www.akleg.gov/basis/Bill/Detail/34?Root=HB32",
+      "01:28:03 WARNING openstates: no roll call for (H) DEADLINE FOR ALL AMS AT 5:00 P.M. MONDAY 4/14 Y21 N16 E3 at https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00668#0668"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
